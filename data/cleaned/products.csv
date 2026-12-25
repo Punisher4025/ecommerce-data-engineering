@@ -1,0 +1,7 @@
+product_id,product_name,category,price,cost
+101,Laptop,Electronics,75000.0,60000.0
+102,Mouse,Electronics,1000.0,500.0
+103,Keyboard,Electronics,2500.0,1500.0
+104,Shoes,Fashion,3000.0,1800.0
+105,T-Shirt,Fashion,800.0,400.0
+106,Headphones,Electronics,4000.0,2500.0

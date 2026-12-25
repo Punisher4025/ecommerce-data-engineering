@@ -1,0 +1,6 @@
+customer_id,customer_name,email,city,state,signup_date
+1,Rahul Sharma,rahul@gmail.com,Delhi,Delhi,2025-01-10
+2,Amit Verma,amit@gmail.com,Mumbai,Maharashtra,2025-02-15
+3,Priya Singh,priya@gmail.com,Meerut,Uttar Pradesh,2025-03-20
+4,Neha Gupta,neha@gmail.com,Pune,Maharashtra,2025-04-05
+5,Karan Kumar,karan@gmail.com,Jaipur,Rajasthan,2025-05-11
